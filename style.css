@@ -1,0 +1,100 @@
+:root {
+  --bg: #EDF0F5; --surface: #FFFFFF; --ink: #0F1B2D; --muted: #4A5873; --line: #D3DAE6;
+  --accent: #2F5BFF; --accent-ink: #FFFFFF; --badge: #FFB703; --badge-ink: #3B2A00;
+  --display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --body: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --bg: #0C1422; --surface: #142036; --ink: #EAF0FB; --muted: #9FB0CC; --line: #26364F; --accent: #6E8DFF; --accent-ink: #0C1422; }
+}
+:root[data-theme="dark"] { --bg: #0C1422; --surface: #142036; --ink: #EAF0FB; --muted: #9FB0CC; --line: #26364F; --accent: #6E8DFF; --accent-ink: #0C1422; }
+
+* { box-sizing: border-box; margin: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 72px; }
+body { background: var(--bg); color: var(--ink); font-family: var(--body); line-height: 1.65; font-size: 1.0625rem; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+.wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+h1, h2, h3 { font-family: var(--display); line-height: 1.1; letter-spacing: -.02em; }
+h2 { font-size: clamp(1.9rem, 4vw, 2.6rem); margin-bottom: 12px; }
+section { padding: 72px 0; }
+.lead { color: var(--muted); max-width: 60ch; margin-bottom: 32px; }
+
+/* navigation */
+header { position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+nav { display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 60px; }
+.logo { font-family: var(--display); font-weight: 800; text-decoration: none; }
+nav ul { display: flex; gap: 20px; list-style: none; padding: 0; overflow-x: auto; }
+nav ul a { text-decoration: none; color: var(--muted); font-size: .95rem; font-weight: 500; white-space: nowrap; }
+nav ul a:hover { color: var(--ink); }
+#theme { background: none; border: 1px solid var(--line); color: var(--ink); border-radius: 999px; padding: 6px 12px; font: inherit; font-size: .85rem; cursor: pointer; }
+
+/* hero */
+.hero { padding: 88px 0 64px; }
+.hero h1 { font-size: clamp(3rem, 10vw, 6.5rem); font-weight: 800; margin-bottom: 20px; }
+.hero .role { font-family: var(--display); font-size: clamp(1.2rem, 3vw, 1.7rem); font-weight: 500; color: var(--muted); margin-bottom: 20px; }
+.hero p.intro { max-width: 56ch; margin-bottom: 32px; }
+.btns { display: flex; flex-wrap: wrap; gap: 12px; }
+.btn { display: inline-block; padding: 12px 22px; border-radius: 10px; font-weight: 600; text-decoration: none; border: 2px solid var(--accent); }
+.btn.primary { background: var(--accent); color: var(--accent-ink); }
+.btn.ghost { color: var(--ink); border-color: var(--line); }
+.btn:hover { border-color: var(--accent); }
+.stats { display: flex; flex-wrap: wrap; gap: 40px; margin-top: 56px; padding-top: 28px; border-top: 1px solid var(--line); }
+.stats b { display: block; font-family: var(--display); font-size: 2.4rem; line-height: 1; }
+.stats span { color: var(--muted); font-size: .95rem; }
+
+/* certifications */
+.filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
+.filters button { font: inherit; font-size: .92rem; font-weight: 500; padding: 7px 16px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); cursor: pointer; }
+.filters button[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+.certs { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 16px; padding: 0; list-style: none; }
+.cert { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 20px; border-top: 5px solid var(--badge); }
+.cert[data-src="Cognitive Class"], .cert[data-src="aneti"] { border-top-color: var(--accent); }
+.cert h3 { font-size: 1.15rem; margin-bottom: 4px; }
+.cert .meta { font-size: .85rem; color: var(--muted); margin-bottom: 10px; }
+.cert p { font-size: .95rem; color: var(--muted); }
+.cert a.verify { display: inline-block; margin-top: 12px; font-size: .9rem; font-weight: 600; color: var(--accent); }
+.hidden { display: none; }
+
+/* parcours */
+.tl { list-style: none; padding: 0; border-left: 2px solid var(--line); margin-left: 6px; }
+.tl li { position: relative; padding: 0 0 36px 28px; }
+.tl li::before { content: ""; position: absolute; left: -8px; top: 8px; width: 14px; height: 14px; border-radius: 50%; background: var(--accent); border: 3px solid var(--bg); }
+.tl .when { font-size: .88rem; color: var(--muted); font-weight: 500; }
+.tl h3 { font-size: 1.35rem; margin: 2px 0 2px; }
+.tl .where { color: var(--muted); margin-bottom: 8px; }
+.tl ul { padding-left: 18px; max-width: 68ch; }
+.tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; padding: 0; list-style: none; }
+.tags li { font-size: .8rem; padding: 3px 10px; border-radius: 6px; background: var(--surface); border: 1px solid var(--line); }
+
+/* compétences */
+.skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+.skill { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 20px; }
+.skill h3 { font-size: 1.1rem; margin-bottom: 10px; }
+.skill .tags { margin-top: 0; }
+
+/* formation, langues, contact */
+.two { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 32px; }
+.two h3 { font-size: 1.2rem; }
+.two p { color: var(--muted); margin-bottom: 16px; }
+.contact { background: var(--ink); color: var(--bg); border-radius: 20px; padding: 48px 32px; }
+.contact h2 { color: var(--bg); }
+.contact p { opacity: .85; margin-bottom: 24px; }
+.contact .btn { border-color: var(--bg); color: var(--bg); }
+.contact .btn.primary { background: var(--bg); color: var(--ink); }
+footer { padding: 32px 0 48px; text-align: center; color: var(--muted); font-size: .9rem; }
+
+/* animation d'entrée */
+@media (prefers-reduced-motion: no-preference) {
+  .hero h1, .hero .role, .hero .intro, .hero .btns { animation: rise .7s both; }
+  .hero .role { animation-delay: .1s; }
+  .hero .intro { animation-delay: .2s; }
+  .hero .btns { animation-delay: .3s; }
+  @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+}
+
+/* mobile */
+@media (max-width: 640px) {
+  nav ul { display: none; }
+  section { padding: 56px 0; }
+}
