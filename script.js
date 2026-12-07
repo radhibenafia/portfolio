@@ -11,6 +11,7 @@ var CERTS = [
   { t: "Unsupervised Learning Methods", s: "SkillsBuild", d: "Déc 2026", p: "Clustering, réduction de dimensionnalité et détection de structures cachées.", link: "" },
   { t: "Big Data 101 (BD0101EN)", s: "Cognitive Class", d: "Nov 2026", p: "Concepts, enjeux et technologies d’analyse de grands volumes de données.", link: "" },
   { t: "Hadoop 101 (BD0111EN)", s: "Cognitive Class", d: "Déc 2026", p: "Écosystème Hadoop : HDFS, MapReduce et principaux outils associés.", link: "" },
+  { t: "Spark fundamentals (BD0111EN)", s: "Cognitive Class", d: "Déc 2026", p: "spark fundamentals", link: "" },
   { t: "Intelligence Artificielle (AI)", s: "aneti", d: "Mars 2026", p: "Formation ANETI en intelligence artificielle : machine learning, deep learning, Big Data (Hadoop, Spark, Kafka) et cybersécurité appliquée à l’IA.", link: "" }
 ];
 
