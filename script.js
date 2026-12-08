@@ -18,6 +18,7 @@ var CERTS = [
   { t: "Kafka spring boot ", s: "Simplilearn", d: "Déc 2026", p: "Introduction to Kafka with Spring Boot", link: "" },
   { t: "MERN SATCK  ", s: "Simplilearn", d: "Déc 2026", p: "mern stack", link: "" },
   { t: "EXPRESS JS  ", s: "Simplilearn", d: "Déc 2026", p: "EXPRESS JS", link: "" },
+  { t: "React  ", s: "Simplilearn", d: "Déc 2026", p: "React", link: "" },
   { t: "Intelligence Artificielle (AI)", s: "aneti", d: "Mars 2026", p: "Formation ANETI en intelligence artificielle : machine learning, deep learning, Big Data (Hadoop, Spark, Kafka) et cybersécurité appliquée à l’IA.", link: "" }
 ];
 
